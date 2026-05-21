@@ -1,0 +1,6 @@
+{
+  "name": "AAJ Coffee",
+  "description": "An elegant, interactive digital experience for AAJ Coffee, a premier specialty coffee shop in Riyadh. Explore our curated menu, rapid takeaway ordering, and modern aesthetic space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
